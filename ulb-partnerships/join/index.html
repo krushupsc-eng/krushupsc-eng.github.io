@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Join the Contractor Network | SEQUEX · ULB Partnerships</title>
+<meta name="description" content="Register your firm with the SEQUEX Contractor Partner Network — matched municipal tender alerts, structured introductions to ULBs, JV support across Maharashtra.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0d0f1a; --bg2:#151829; --card:#1b1f35; --line:#2a2f4d;
+    --text:#eef0fb; --muted:#a3a8c7;
+    --c1:#ffcc33; --c2:#ff5c8a; --c3:#4dd4ff; --c4:#8a6bff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:760px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:10;background:rgba(13,15,26,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav{display:flex;align-items:center;justify-content:space-between;height:64px;max-width:1080px;margin:0 auto;padding:0 20px}
+  .logo-mark{width:34px;height:34px;flex:0 0 34px}
+  .logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;letter-spacing:2px;display:flex;align-items:center;gap:10px}
+  .dots{display:grid;grid-template-columns:repeat(2,9px);gap:3px}
+  .dots i{width:9px;height:9px;border-radius:2px;display:block}
+  .dots i:nth-child(1){background:var(--c1)}.dots i:nth-child(2){background:var(--c2)}
+  .dots i:nth-child(3){background:var(--c3)}.dots i:nth-child(4){background:var(--c4)}
+  .links{display:flex;gap:26px;font-size:15px;color:var(--muted)}
+  .links a:hover{color:var(--text)}
+  main{padding:56px 0 72px}
+  .tag{display:inline-block;font-size:13px;font-weight:600;color:var(--c3);border:1px solid rgba(77,212,255,.35);border-radius:999px;padding:5px 14px;margin-bottom:18px}
+  h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(28px,5vw,40px);line-height:1.15;margin-bottom:10px}
+  .lead{color:var(--muted);font-size:16px;margin-bottom:6px}
+  .req-note{color:var(--muted);font-size:13.5px;margin-bottom:30px}
+  .fcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px}
+  .frow{display:grid;gap:16px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  label.flabel{font-size:13.5px;color:var(--muted);display:block}
+  label.flabel .req{color:var(--c1)}
+  input[type=text],input[type=tel],input[type=email],select,textarea{
+    width:100%;margin-top:6px;padding:12px;border-radius:10px;border:1px solid var(--line);
+    background:var(--bg2);color:var(--text);font-size:15px;font-family:inherit}
+  input:focus,select:focus,textarea:focus{outline:2px solid rgba(77,212,255,.5);border-color:var(--c3)}
+  textarea{resize:vertical}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+  .chip{border:1px solid var(--line);background:var(--bg2);border-radius:999px;padding:7px 14px;font-size:13.5px;color:var(--text);cursor:pointer;user-select:none}
+  .chip input{display:none}
+  .chip:has(input:checked){background:var(--text);color:var(--bg);border-color:var(--text);font-weight:600}
+  .submit{width:100%;padding:14px;border-radius:10px;border:none;background:var(--c1);color:#0d0f1a;font-weight:700;font-size:16px;cursor:pointer;font-family:inherit}
+  .submit:hover{opacity:.9}
+  .submit:disabled{opacity:.5;cursor:wait}
+  .ok{display:none;background:rgba(77,212,255,.12);border:1px solid rgba(77,212,255,.35);border-radius:12px;padding:16px 18px;font-size:15px;margin-top:16px}
+  .err{display:none;background:rgba(255,92,138,.12);border:1px solid rgba(255,92,138,.4);border-radius:12px;padding:16px 18px;font-size:15px;margin-top:16px}
+  .privacy{font-size:12.5px;color:var(--muted);text-align:center;margin-top:16px}
+  .hp{position:absolute;left:-9999px;top:-9999px;height:1px;width:1px;overflow:hidden}
+  footer{padding:36px 0;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+  footer .fwrap{max-width:1080px;margin:0 auto;padding:0 20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+  @media (max-width:640px){ .two{grid-template-columns:1fr} .links{display:none} .fcard{padding:22px} }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="/" class="logo"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><rect x="1" y="1" width="62" height="62" rx="12" fill="#12284B" stroke="#C9A227" stroke-width="2"/><rect x="14" y="13" width="36" height="5" rx="2" fill="#C9A227"/><rect x="18" y="23" width="6" height="22" rx="2" fill="#FFFFFF"/><rect x="29" y="23" width="6" height="22" rx="2" fill="#FFFFFF"/><rect x="40" y="23" width="6" height="22" rx="2" fill="#FFFFFF"/><rect x="14" y="49" width="36" height="5" rx="2" fill="#C9A227"/></svg>SEQUEX</a>
+    <div class="links">
+      <a href="/ulb-partnerships/">ULB Partnerships</a>
+      <a href="/ulb-partnerships/ulb-enquiry/">For ULBs</a>
+      <a href="/#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap">
+    <span class="tag">For Contractors · Maharashtra</span>
+    <h1>Join the Contractor Network</h1>
+    <p class="lead">Fill this in two minutes. No login, no OTP. We verify every registration personally before adding it to the network.</p>
+    <p class="req-note">Fields marked <span style="color:var(--c1)">*</span> are required — everything else is optional.</p>
+
+    <div class="fcard">
+      <form id="cform" novalidate>
+        <div class="frow">
+          <label class="flabel">Firm / Company Name <span class="req">*</span>
+            <input type="text" name="firm_name" required placeholder="e.g. Shree Constructions">
+          </label>
+          <label class="flabel">Type of Firm
+            <select name="firm_type">
+              <option>Proprietorship</option>
+              <option>Partnership</option>
+              <option>LLP</option>
+              <option>Private Limited</option>
+              <option>NGO / Trust / Society</option>
+              <option>Individual Contractor</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label class="flabel">Contact Person Name <span class="req">*</span>
+            <input type="text" name="contact_person" required placeholder="Your full name">
+          </label>
+          <div class="two">
+            <label class="flabel">Mobile / WhatsApp <span class="req">*</span>
+              <input type="tel" name="mobile" required pattern="[0-9+ -]{10,15}" placeholder="98XXXXXXXX">
+            </label>
+            <label class="flabel">Email (optional)
+              <input type="email" name="email" placeholder="you@firm.com">
+            </label>
+          </div>
+          <label class="flabel">City / District <span class="req">*</span>
+            <input type="text" name="city_district" required placeholder="e.g. Akola">
+          </label>
+          <div>
+            <span class="flabel">Work you can take (choose one or more)</span>
+            <div class="chips">
+              <label class="chip"><input type="checkbox" name="work_types" value="Civil & Construction">Civil &amp; Construction</label>
+              <label class="chip"><input type="checkbox" name="work_types" value="Solid Waste & IEC">Solid Waste &amp; IEC</label>
+              <label class="chip"><input type="checkbox" name="work_types" value="Water & Drainage">Water &amp; Drainage</label>
+              <label class="chip"><input type="checkbox" name="work_types" value="Roads">Roads</label>
+              <label class="chip"><input type="checkbox" name="work_types" value="Electrical">Electrical</label>
+              <label class="chip"><input type="checkbox" name="work_types" value="Supply & Procurement">Supply &amp; Procurement</label>
+              <label class="chip"><input type="checkbox" name="work_types" value="Other">Other</label>
+            </div>
+          </div>
+          <div class="two">
+            <label class="flabel">Contractor Class (if any)
+              <input type="text" name="contractor_class" placeholder="e.g. Class IV">
+            </label>
+            <label class="flabel">Annual Turnover (optional)
+              <select name="turnover">
+                <option value="">— Select —</option>
+                <option>Below ₹25 lakh</option>
+                <option>₹25 lakh – ₹1 crore</option>
+                <option>₹1 – 5 crore</option>
+                <option>₹5 – 20 crore</option>
+                <option>₹20 – 50 crore</option>
+                <option>₹50 crore &amp; above</option>
+              </select>
+            </label>
+          </div>
+          <label class="flabel">Past work — in short (optional)
+            <textarea name="past_work" rows="3" placeholder="2–3 works you have done, with the ULB / department"></textarea>
+          </label>
+          <div class="hp" aria-hidden="true">
+            <label>Leave this field empty<input type="text" name="company_website" tabindex="-1" autocomplete="off"></label>
+          </div>
+          <button type="submit" class="submit" id="csubmit">Join the Network</button>
+        </div>
+        <div class="ok" id="cok">Thank you! Your registration has been received. The SEQUEX team will verify it and contact you on WhatsApp.</div>
+        <div class="err" id="cerr">Something went wrong while submitting. Please try again, or reach us on WhatsApp: +91 75177 58777.</div>
+        <p class="privacy">Your details stay only with SEQUEX — they are never shared or sold.</p>
+      </form>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="fwrap">
+    <span>© 2026 SEQUEX is a brand of <strong>Foundry Enterprises</strong>, Nevasa, Ahilyanagar, Maharashtra.</span>
+    <span><a href="/ulb-partnerships/">← Back to ULB Partnerships</a></span>
+  </div>
+</footer>
+
+<script src="https://www.google.com/recaptcha/api.js?render=6LeO_EAuAAAAADuPBeCQ5Dbia7NDwiag-gsUPhH4"></script>
+<script>
+  var FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbzCAYlxnoCnkYpLfO81_dIqaHy-cOAcWC6zsuI9RDYctMzl48iMR3JwYIC34pZxgIVwDw/exec";
+  var RECAPTCHA_SITE_KEY = "6LeO_EAuAAAAADuPBeCQ5Dbia7NDwiag-gsUPhH4";
+  document.getElementById('cform').addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var form = ev.target;
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    var ok = document.getElementById('cok'), err = document.getElementById('cerr'), btn = document.getElementById('csubmit');
+    ok.style.display = 'none'; err.style.display = 'none';
+    // Honeypot: a human never fills this. Pretend success, send nothing.
+    if (form.company_website.value) { ok.style.display = 'block'; form.reset(); return; }
+    btn.disabled = true; btn.textContent = 'Submitting…';
+    function send(token){
+      var data = { form_type: 'contractor' };
+      new FormData(form).forEach(function(v, k){
+        if (k === 'company_website') return;
+        if (data[k]) { data[k] = data[k] + ', ' + v; } else { data[k] = v; }
+      });
+      data.recaptcha_token = token || '';
+      fetch(FORM_ENDPOINT, { method: 'POST', body: JSON.stringify(data) })
+        .then(function(r){ return r.json(); })
+        .then(function(res){
+          btn.disabled = false; btn.textContent = 'Join the Network';
+          if (res && res.ok) { ok.style.display = 'block'; form.reset(); }
+          else { err.style.display = 'block'; }
+        })
+        .catch(function(){ btn.disabled = false; btn.textContent = 'Join the Network'; err.style.display = 'block'; });
+    }
+    if (window.grecaptcha && RECAPTCHA_SITE_KEY.indexOf('__') !== 0) {
+      grecaptcha.ready(function(){ grecaptcha.execute(RECAPTCHA_SITE_KEY, {action: 'contractor_join'}).then(send).catch(function(){ send(''); }); });
+    } else { send(''); }
+  });
+</script>
+</body>
+</html>
